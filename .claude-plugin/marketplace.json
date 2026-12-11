@@ -4,6 +4,7 @@
     "name": "ctrlgrowth.ai",
     "url": "https://ctrlgrowth.ai"
   },
+  "description": "Claude plugins by ctrlgrowth.ai: practical methods to get real work done with Claude.",
   "plugins": [
     {
       "name": "api-and-chrome",
