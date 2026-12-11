@@ -1,0 +1,15 @@
+{
+  "name": "ctrlgrowth",
+  "owner": {
+    "name": "ctrlgrowth.ai",
+    "url": "https://ctrlgrowth.ai"
+  },
+  "plugins": [
+    {
+      "name": "api-and-chrome",
+      "displayName": "API and Chrome",
+      "source": "./plugins/api-and-chrome",
+      "description": "Make APIs/MCP connectors and Claude in Chrome work together: API first, Chrome only for the gaps, both at the same time."
+    }
+  ]
+}

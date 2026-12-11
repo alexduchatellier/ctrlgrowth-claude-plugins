@@ -1,0 +1,9 @@
+{
+  "name": "api-and-chrome",
+  "version": "1.0.0",
+  "description": "Make APIs/MCP connectors and Claude in Chrome work together: the API does everything it can, Chrome only does the clicks the API can't, both at the same time, and the user only signs in and clicks the final button.",
+  "author": {
+    "name": "ctrlgrowth.ai",
+    "url": "https://ctrlgrowth.ai"
+  }
+}
